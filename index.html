@@ -1,27 +1,604 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>K. Visweswar | Portfolio</title>
+<title>Vaishnavi Kommineni | Portfolio</title>
+
 <style>
-:root{--bg:#080d18;--panel:#101a2b;--panel2:#121f33;--text:#edf3ff;--muted:#9eacc5;--accent:#66e3c4;--accent2:#8aa8ff;--line:rgba(154,178,220,.15)}
-*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(ellipse at 12% 0%,#172742 0,transparent 38%),radial-gradient(ellipse at 88% 30%,#15263d 0,transparent 35%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.65}
-.container{width:min(1080px,92%);margin:auto} nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}.brand{font-weight:700;letter-spacing:.04em;color:var(--accent)}nav a{color:var(--muted);text-decoration:none;margin-left:20px;font-size:.92rem;transition:.2s}nav a:hover{color:var(--accent);cursor:pointer}
-.hero{padding:78px 0 55px;min-height:350px;display:flex;flex-direction:column;justify-content:center}.eyebrow{color:var(--accent);letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;font-weight:700}.hero h1{font-size:clamp(2.5rem,7vw,5.2rem);line-height:1.08;margin:13px 0 18px;letter-spacing:-.04em;transition:transform .25s,color .25s,text-shadow .25s;display:inline-block;cursor:pointer}.hero h1:hover{transform:translateY(-4px);color:var(--accent);text-shadow:0 0 28px rgba(102,227,196,.25)}.hero p{max-width:700px;color:var(--muted);font-size:1.08rem;margin:0}.tagline{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}.tag{border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:#c8d5ea;font-size:.84rem;background:rgba(255,255,255,.025)}
-section{padding:36px 0 48px}section h2{font-size:1.65rem;margin:0 0 8px;letter-spacing:-.02em;display:inline-block;transition:color .2s,transform .2s;cursor:pointer}section h2:hover{color:var(--accent);transform:translateX(4px)}.section-intro{color:var(--muted);margin:0 0 25px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:linear-gradient(140deg,rgba(18,31,51,.96),rgba(13,21,35,.96));border:1px solid var(--line);border-radius:17px;padding:22px;transition:transform .22s,border-color .22s,box-shadow .22s}.card:hover{transform:translateY(-5px);border-color:rgba(102,227,196,.45);box-shadow:0 12px 35px rgba(0,0,0,.18);cursor:pointer}.card h3{margin:0 0 5px;font-size:1.08rem}.card p{margin:5px 0;color:var(--muted)}.meta{font-size:.9rem;color:var(--accent2)!important}.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.skill{padding:17px 15px;text-align:center;border:1px solid var(--line);border-radius:13px;background:var(--panel);font-weight:600;transition:.2s}.skill:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-3px);cursor:pointer}.projects{grid-template-columns:repeat(2,minmax(0,1fr))}.project-num{font-size:.75rem;color:var(--accent);letter-spacing:.12em;margin-bottom:8px}.project-card h3{font-size:1.15rem}.project-card p{font-size:.95rem}.project-tech{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}.project-tech span{font-size:.75rem;padding:3px 8px;border-radius:7px;background:#1a2940;color:#bac9e3}.education{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.edu-card{min-height:150px}.edu-card .year{font-size:.8rem;color:var(--accent);font-weight:600}.strengths{display:flex;flex-wrap:wrap;gap:10px}.strength{background:rgba(102,227,196,.08);border:1px solid rgba(102,227,196,.18);padding:9px 14px;border-radius:10px;color:#d8f8f0;transition:.2s}.strength:hover{transform:translateY(-2px);border-color:var(--accent);cursor:pointer}footer{padding:28px 0 35px;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:.9rem}
-@media(max-width:680px){nav{align-items:flex-start;gap:12px;flex-direction:column}nav .links a{margin:0 13px 0 0}.hero{padding:56px 0 35px}.grid,.projects,.education{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}section{padding:27px 0 35px}}
+:root {
+--bg:#080d18;
+--panel:#101a2b;
+--text:#edf3ff;
+--muted:#9eacc5;
+--accent:#66e3c4;
+--accent2:#8aa8ff;
+--line:rgba(154,178,220,.15);
+}
+
+* {
+box-sizing:border-box;
+}
+
+html {
+scroll-behavior:smooth;
+}
+
+body {
+margin:0;
+background:
+radial-gradient(ellipse at 12% 0%,#172742 0,transparent 38%),
+radial-gradient(ellipse at 88% 30%,#15263d 0,transparent 35%),
+var(--bg);
+color:var(--text);
+font-family:Inter,Segoe UI,Arial,sans-serif;
+line-height:1.65;
+}
+
+.container {
+width:min(1080px,92%);
+margin:auto;
+}
+
+nav {
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:22px 0;
+border-bottom:1px solid var(--line);
+}
+
+.brand {
+font-weight:700;
+letter-spacing:.04em;
+color:var(--accent);
+}
+
+nav a {
+color:var(--muted);
+text-decoration:none;
+margin-left:20px;
+font-size:.92rem;
+transition:.2s;
+}
+
+nav a:hover {
+color:var(--accent);
+}
+
+.hero {
+padding:78px 0 55px;
+min-height:350px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.eyebrow {
+color:var(--accent);
+letter-spacing:.16em;
+text-transform:uppercase;
+font-size:.78rem;
+font-weight:700;
+}
+
+.hero h1 {
+font-size:clamp(2.5rem,7vw,5.2rem);
+line-height:1.08;
+margin:13px 0 18px;
+letter-spacing:-.04em;
+transition:.25s;
+display:inline-block;
+cursor:pointer;
+}
+
+.hero h1:hover {
+transform:translateY(-4px);
+color:var(--accent);
+text-shadow:0 0 28px rgba(102,227,196,.25);
+}
+
+.hero p {
+max-width:750px;
+color:var(--muted);
+font-size:1.08rem;
+margin:0;
+}
+
+.tagline {
+display:flex;
+flex-wrap:wrap;
+gap:9px;
+margin-top:24px;
+}
+
+.tag {
+border:1px solid var(--line);
+border-radius:999px;
+padding:6px 12px;
+color:#c8d5ea;
+font-size:.84rem;
+background:rgba(255,255,255,.025);
+}
+
+section {
+padding:36px 0 48px;
+}
+
+section h2 {
+font-size:1.65rem;
+margin:0 0 8px;
+letter-spacing:-.02em;
+display:inline-block;
+transition:.2s;
+}
+
+section h2:hover {
+color:var(--accent);
+transform:translateX(4px);
+}
+
+.section-intro {
+color:var(--muted);
+margin:0 0 25px;
+}
+
+.grid {
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:16px;
+}
+
+.card {
+background:linear-gradient(140deg,rgba(18,31,51,.96),rgba(13,21,35,.96));
+border:1px solid var(--line);
+border-radius:17px;
+padding:22px;
+transition:.22s;
+}
+
+.card:hover {
+transform:translateY(-5px);
+border-color:rgba(102,227,196,.45);
+box-shadow:0 12px 35px rgba(0,0,0,.18);
+}
+
+.card h3 {
+margin:0 0 5px;
+font-size:1.08rem;
+}
+
+.card p {
+margin:5px 0;
+color:var(--muted);
+}
+
+.meta {
+font-size:.9rem;
+color:var(--accent2)!important;
+}
+
+.skills {
+display:grid;
+grid-template-columns:repeat(4,minmax(0,1fr));
+gap:12px;
+}
+
+.skill {
+padding:17px 15px;
+text-align:center;
+border:1px solid var(--line);
+border-radius:13px;
+background:var(--panel);
+font-weight:600;
+transition:.2s;
+}
+
+.skill:hover {
+border-color:var(--accent);
+color:var(--accent);
+transform:translateY(-3px);
+}
+
+.projects {
+grid-template-columns:repeat(2,minmax(0,1fr));
+}
+
+.project-num {
+font-size:.75rem;
+color:var(--accent);
+letter-spacing:.12em;
+margin-bottom:8px;
+}
+
+.project-tech {
+display:flex;
+flex-wrap:wrap;
+gap:7px;
+margin-top:13px;
+}
+
+.project-tech span {
+font-size:.75rem;
+padding:3px 8px;
+border-radius:7px;
+background:#1a2940;
+color:#bac9e3;
+}
+
+.education {
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:16px;
+}
+
+.edu-card {
+min-height:150px;
+}
+
+.edu-card .year {
+font-size:.8rem;
+color:var(--accent);
+font-weight:600;
+}
+
+.strengths {
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+}
+
+.strength {
+background:rgba(102,227,196,.08);
+border:1px solid rgba(102,227,196,.18);
+padding:9px 14px;
+border-radius:10px;
+color:#d8f8f0;
+transition:.2s;
+}
+
+.strength:hover {
+transform:translateY(-2px);
+border-color:var(--accent);
+}
+
+footer {
+padding:28px 0 35px;
+border-top:1px solid var(--line);
+color:var(--muted);
+text-align:center;
+font-size:.9rem;
+}
+
+@media(max-width:680px) {
+nav {
+align-items:flex-start;
+gap:12px;
+flex-direction:column;
+}
+
+nav .links a {
+margin:0 13px 0 0;
+}
+
+.hero {
+padding:56px 0 35px;
+}
+
+.grid,.projects,.education {
+grid-template-columns:1fr;
+}
+
+.skills {
+grid-template-columns:repeat(2,minmax(0,1fr));
+}
+
+section {
+padding:27px 0 35px;
+}
+}
 </style>
 </head>
+
 <body>
+
 <div class="container">
-<nav><div class="brand">K.V. / PORTFOLIO</div><div class="links"><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a></div></nav>
-<header class="hero" id="about"><div class="eyebrow">Aspiring technologist · Student developer</div><h1>K. Visweswar</h1><p>I am an enthusiastic learner with a strong interest in technology, programming, and creative problem-solving. I enjoy exploring how ideas can become practical solutions, learning new tools, and building my skills step by step. I aim to grow into a capable developer who creates useful, thoughtful, and user-friendly technology.</p><div class="tagline"><span class="tag">Curious Learner</span><span class="tag">Problem Solver</span><span class="tag">Technology Enthusiast</span><span class="tag">Creative Thinker</span></div></header>
-<section id="education"><h2>Educational Details</h2><p class="section-intro">My academic journey and current studies.</p><div class="education"><article class="card edu-card"><div class="year">SCHOOL EDUCATION</div><h3>Sri Chaitanya School</h3><p>Completed 10th grade</p><p class="meta">CGPA: 9.8</p></article><article class="card edu-card"><div class="year">INTERMEDIATE</div><h3>Sri Chaitanya College</h3><p>Completed Intermediate education</p><p class="meta">Score: 986 marks</p></article><article class="card edu-card" style="grid-column:1/-1"><div class="year">CURRENTLY PURSUING</div><h3>B.Tech — Computer Science and Engineering</h3><p>Vignan's Foundation for Science, Technology and Research</p><p class="meta">Undergraduate student</p></article></div></section>
-<section id="skills"><h2>Skills</h2><p class="section-intro">Technical skills and areas I am developing.</p><div class="skills"><div class="skill">C Programming</div><div class="skill">Python</div><div class="skill">Java</div><div class="skill">HTML</div><div class="skill">CSS</div><div class="skill">JavaScript Basics</div><div class="skill">Prompt Engineering</div><div class="skill">AI Tools</div><div class="skill">Problem Solving</div><div class="skill">Logical Thinking</div><div class="skill">Presentation Skills</div><div class="skill">Creative Ideation</div></div></section>
-<section id="projects"><h2>Projects & Concepts</h2><p class="section-intro">Project ideas that reflect my interests in software, AI, and practical problem-solving.</p><div class="grid projects"><article class="card project-card"><div class="project-num">01 / SOFTWARE</div><h3>Mini Bank Account System</h3><p>A console-based banking program to manage account types, deposits, withdrawals, balances, and minimum-balance rules.</p><div class="project-tech"><span>C Programming</span><span>Logic</span></div></article><article class="card project-card"><div class="project-num">02 / AI</div><h3>AI Corporate Employee</h3><p>A prototype AI assistant designed to help with workplace tasks such as organizing requests, answering common questions, and assisting with routine workflows.</p><div class="project-tech"><span>Python</span><span>AI</span><span>Streamlit</span></div></article><article class="card project-card"><div class="project-num">03 / WEB</div><h3>Student Study Planner</h3><p>A simple web tool to organize subjects, tasks, deadlines, and study sessions in one place with progress tracking.</p><div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article><article class="card project-card"><div class="project-num">04 / SMART SYSTEM</div><h3>Smart Environment Monitor</h3><p>A sensor-based concept that monitors environmental conditions and presents readings in an easy-to-understand dashboard.</p><div class="project-tech"><span>Sensors</span><span>IoT Concept</span><span>Data Display</span></div></article><article class="card project-card"><div class="project-num">05 / AI</div><h3>AI Learning Assistant</h3><p>A study-focused assistant concept that helps learners explore topics, organize notes, and generate practice questions for revision.</p><div class="project-tech"><span>Python</span><span>AI Tools</span><span>Prompt Design</span></div></article><article class="card project-card"><div class="project-num">06 / WEB</div><h3>Personal Portfolio Website</h3><p>A responsive personal webpage showcasing academic background, skills, interests, and project ideas in a clean interactive layout.</p><div class="project-tech"><span>HTML</span><span>CSS</span><span>Responsive Design</span></div></article></div></section>
-<section id="strengths"><h2>Personal Strengths</h2><p class="section-intro">Positive qualities I bring to learning and working on ideas.</p><div class="strengths"><span class="strength">Curiosity & Exploration</span><span class="strength">Continuous Learning</span><span class="strength">Determination</span><span class="strength">Adaptability</span><span class="strength">Analytical Thinking</span><span class="strength">Attention to Detail</span><span class="strength">Collaboration</span><span class="strength">Growth Mindset</span></div></section>
-<footer>Designed as a single-page student portfolio · K. Visweswar</footer>
+
+<!-- NAVIGATION -->
+
+<nav>
+<div class="brand">V.K. / PORTFOLIO</div>
+
+<div class="links">
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#strengths">Strengths</a>
 </div>
+</nav>
+
+
+<!-- ABOUT ME -->
+
+<header class="hero" id="about">
+
+<div class="eyebrow">
+Aspiring Software Developer · B.Tech Student
+</div>
+
+<h1>Vaishnavi Kommineni</h1>
+
+<p>
+Hello! I'm Vaishnavi Kommineni, a first-year B.Tech Computer Science
+and Engineering student with a growing passion for technology,
+programming, and web development.
+
+I'm currently exploring different programming languages,
+strengthening my logical thinking, and learning how to transform
+ideas into practical solutions.
+
+I believe in continuous learning, embracing challenges,
+and improving myself through consistent effort.
+My goal is to become a skilled software developer
+and create meaningful technology.
+</p>
+
+<div class="tagline">
+<span class="tag">Curious Learner</span>
+<span class="tag">Aspiring Developer</span>
+<span class="tag">Hardworking</span>
+<span class="tag">Creative Thinker</span>
+<span class="tag">Problem Solver</span>
+</div>
+
+</header>
+
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+<h2>Educational Background</h2>
+
+<p class="section-intro">
+My academic journey and current studies.
+</p>
+
+<div class="education">
+
+<article class="card edu-card">
+
+<div class="year">SECONDARY EDUCATION</div>
+
+<h3>Delhi Public School (DPS)</h3>
+
+<p>Completed 10th Grade</p>
+
+<p class="meta">CGPA: 9.5</p>
+
+</article>
+
+
+<article class="card edu-card">
+
+<div class="year">HIGHER SECONDARY EDUCATION</div>
+
+<h3>Delhi Public School (DPS)</h3>
+
+<p>Completed 12th Grade</p>
+
+<p class="meta">CGPA: 9.7</p>
+
+</article>
+
+
+<article class="card edu-card" style="grid-column:1/-1">
+
+<div class="year">CURRENTLY PURSUING</div>
+
+<h3>B.Tech — Computer Science and Engineering</h3>
+
+<p>Vignan's Foundation for Science, Technology and Research</p>
+
+<p class="meta">First Year Undergraduate Student</p>
+
+</article>
+
+</div>
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2>Technical Skills</h2>
+
+<p class="section-intro">
+Technologies I'm learning and skills I'm continuously developing.
+</p>
+
+<div class="skills">
+
+<div class="skill">C Programming</div>
+
+<div class="skill">Python</div>
+
+<div class="skill">C++</div>
+
+<div class="skill">Java</div>
+
+<div class="skill">HTML5</div>
+
+<div class="skill">CSS3</div>
+
+<div class="skill">JavaScript</div>
+
+<div class="skill">Web Development</div>
+
+<div class="skill">Problem Solving</div>
+
+<div class="skill">Logical Thinking</div>
+
+<div class="skill">AI Tools</div>
+
+<div class="skill">Prompt Engineering</div>
+
+</div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2>Projects & Learning Goals</h2>
+
+<p class="section-intro">
+Ideas and practical projects I'm interested in exploring
+as I develop my technical skills.
+</p>
+
+<div class="grid projects">
+
+<article class="card">
+
+<div class="project-num">01 / PROGRAMMING</div>
+
+<h3>Mini Banking System</h3>
+
+<p>
+A beginner-friendly console application to understand
+banking operations such as deposits, withdrawals,
+balance checking, and account management.
+</p>
+
+<div class="project-tech">
+<span>C Programming</span>
+<span>Logic Building</span>
+</div>
+
+</article>
+
+
+<article class="card">
+
+<div class="project-num">02 / WEB DEVELOPMENT</div>
+
+<h3>Personal Portfolio Website</h3>
+
+<p>
+A responsive personal website showcasing my education,
+technical skills, interests, and learning journey
+using modern web technologies.
+</p>
+
+<div class="project-tech">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+</div>
+
+</article>
+
+
+<article class="card">
+
+<div class="project-num">03 / WEB DEVELOPMENT</div>
+
+<h3>Student Study Planner</h3>
+
+<p>
+A simple productivity website designed to organize
+academic subjects, daily tasks, deadlines,
+and study schedules.
+</p>
+
+<div class="project-tech">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+</div>
+
+</article>
+
+
+<article class="card">
+
+<div class="project-num">04 / PYTHON & AI</div>
+
+<h3>AI Learning Assistant</h3>
+
+<p>
+An educational assistant concept that helps students
+understand topics, organize learning materials,
+and generate practice questions.
+</p>
+
+<div class="project-tech">
+<span>Python</span>
+<span>AI Tools</span>
+<span>Prompt Engineering</span>
+</div>
+
+</article>
+
+</div>
+</section>
+
+
+<!-- PERSONAL STRENGTHS -->
+
+<section id="strengths">
+
+<h2>Personal Strengths</h2>
+
+<p class="section-intro">
+Qualities that define my approach towards learning,
+challenges, and personal growth.
+</p>
+
+<div class="strengths">
+
+<span class="strength">Hardworking</span>
+
+<span class="strength">Curiosity & Exploration</span>
+
+<span class="strength">Quick Learner</span>
+
+<span class="strength">Determination</span>
+
+<span class="strength">Adaptability</span>
+
+<span class="strength">Creative Thinking</span>
+
+<span class="strength">Self-Motivation</span>
+
+<span class="strength">Analytical Thinking</span>
+
+<span class="strength">Continuous Learning</span>
+
+<span class="strength">Growth Mindset</span>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>Designed & Developed by Vaishnavi Kommineni</p>
+
+<p>Learning Today · Building Tomorrow</p>
+
+</footer>
+
+</div>
+
 </body>
 </html>
